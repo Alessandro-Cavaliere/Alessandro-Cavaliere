@@ -13,9 +13,11 @@
 
 <h1 align="center">Hi there, I'm Alessandro. <br>Welcome to my GitHub profile  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40"></h1>
 
-<p>📚 <b>Blockchain Developer</b>, <b>Graduated MSc in Cybersecurity</b> at the University of Salerno and <a href = "https://cyberchallenge.it/" ><b>CyberChallenge.IT</b></a> 2024 finalist 💻, Passionate about computer science and innovation ⚡. <br>🚀 I am constantly seeking new challenges and emerging technologies to explore.<br>
+<p>📚 <b>Cyber Threat Intelligence Analyst</b>, <b>Blockchain Developer</b> and <a href = "https://cyberchallenge.it/" ><b>CyberChallenge.IT</b></a> 2024 finalist 💻, Passionate about computer science and innovation ⚡. <br>🚀 I am constantly seeking new challenges and emerging technologies to explore.<br>
 🎯 In recent years my interest has shifted towards the world of Blockchain and Web 3.0 <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"><br>
-🔐 For my Master's Thesis I developed a research framework written in Rust exploring <b>Zero-Knowledge Proofs</b> and <b>Zero-Knowledge Virtual Machines</b> for privacy-preserving smart contract vulnerability disclosure. This framework enables verifiable exploit demonstration without disclosing vulnerability details.</p>
+🔐 For my Master's thesis, I developed a research framework written in Rust exploring <b>Zero-Knowledge Proofs</b> and <b>Zero-Knowledge Virtual Machines</b> for privacy-preserving smart contract vulnerability disclosure. This framework enables verifiable exploit demonstrations without disclosing sensitive vulnerability details.
+
+Based on this work, I authored a research paper titled *"A Framework for Zero-Knowledge Proofs of Exploits in Solidity Smart Contracts"*, which was accepted at **ACM SAC 2026** and is available in the ACM Digital Library -> [HERE](https://dl.acm.org/doi/10.1145/3748522.3779811).
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
