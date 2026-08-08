@@ -6,7 +6,7 @@
 </div>
 <br>
 <div align="center">
-<a href = "https://drive.google.com/file/d/1USxAI2RlmiErVl-p65TnBVmgzXEg9qBP/view?usp=sharing" ><img src="https://img.shields.io/badge/My%20CV-%40Alessandro_Cavaliere-blue" width="175" height="30"></a>
+<a href = "https://drive.google.com/file/d/1iTF19Jd7577evxYOfITgEo09PKs0vQiJ/view?usp=sharing" ><img src="https://img.shields.io/badge/My%20CV-%40Alessandro_Cavaliere-blue" width="175" height="30"></a>
 <a href = "https://bytethecookies.github.io/" ><img src="https://img.shields.io/badge/My%20CTF%20Team-%20ByteTheCookies-d09e60" width="175" height="30"></a>
 <a href = "https://alessandro-cavaliere.eth.limo" ><img src="https://img.shields.io/badge/Website-My%20Portfolio%20Website-86343e" width="175" height="30"></a>
 </div>
