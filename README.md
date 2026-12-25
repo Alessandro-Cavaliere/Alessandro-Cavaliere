@@ -33,19 +33,24 @@ Based on this work, I authored a research paper titled *"A Framework for Zero-Kn
 <h3 align="center">Back End:</h3>
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://skillicons.dev/icons?i=py,rust,java,js,nodejs,mongodb,mysql,git&perline=4">
-    <img src="https://skillicons.dev/icons?i=py,rust,java,js,nodejs,mongodb,mysql,git" alt="Python, Rust, Java, JavaScript, Node.js, MongoDB, MySQL, Git">
-  </picture>
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" width="48" alt="Python" title="Python"></a>
+  <a href="https://www.rust-lang.org/"><img src="https://skillicons.dev/icons?i=rust" width="48" alt="Rust" title="Rust"></a>
+  <a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" width="48" alt="Java" title="Java"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" title="JavaScript"></a>
+  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js" title="Node.js"></a>
+  <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="48" alt="MongoDB" title="MongoDB"></a>
+  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="48" alt="MySQL" title="MySQL"></a>
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" title="Git"></a>
 </p>
 
 <h3 align="center">Front End:</h3>
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://skillicons.dev/icons?i=react,ts,js,html,css&perline=3">
-    <img src="https://skillicons.dev/icons?i=react,ts,js,html,css" alt="React, TypeScript, JavaScript, HTML, CSS">
-  </picture>
+  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React" title="React"></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" title="TypeScript"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" title="JavaScript"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML" title="HTML"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS" title="CSS"></a>
 </p>
 
 <h3 align="center">Cyber Security Tools:</h3>
